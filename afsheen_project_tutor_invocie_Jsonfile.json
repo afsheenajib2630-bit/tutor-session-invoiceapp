@@ -1,0 +1,66 @@
+{
+  "CL-101": {
+    "client_id": "CL-101",
+    "sessions": [
+      {
+        "session_topic": "Python Basics & Loops",
+        "fee": 250.0
+      },
+      {
+        "session_topic": "Functions & File Handling",
+        "fee": 250.0
+      }
+    ],
+    "subtotal": 500.0,
+    "discount": 75.0,
+    "vat": 21.25,
+    "total": 446.25
+  },
+  "CL-102": {
+    "client_id": "CL-102",
+    "sessions": [
+      {
+        "session_topic": "Gradio UI Fundamentals",
+        "fee": 180.0
+      }
+    ],
+    "subtotal": 180.0,
+    "discount": 0.0,
+    "vat": 9.0,
+    "total": 189.0
+  },
+  "CL-204": {
+    "client_id": "CL-204",
+    "sessions": [
+      {
+        "session_topic": "PYTHON OOP",
+        "fee": 400.0
+      },
+      {
+        "session_topic": "Gradio App Review",
+        "fee": 400.0
+      }
+    ],
+    "subtotal": 800.0,
+    "discount": 120.0,
+    "vat": 34.0,
+    "total": 714.0
+  },
+  "CL-303": {
+    "client_id": "CL-303",
+    "sessions": [
+      {
+        "session_topic": "python oop",
+        "fee": 400.0
+      },
+      {
+        "session_topic": "Gradio App Review",
+        "fee": 400.0
+      }
+    ],
+    "subtotal": 800.0,
+    "discount": 120.0,
+    "vat": 34.0,
+    "total": 714.0
+  }
+}
